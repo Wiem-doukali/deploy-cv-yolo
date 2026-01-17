@@ -1,0 +1,78 @@
+# .github/workflows/ci.yml
+name: YOLO Deployment Pipeline
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+  release:
+    types: [published]
+
+env:
+  MODEL_NAME: "yolo"
+  DOCKER_IMAGE: "ghcr.io/${{ github.repository }}/yolo-serve:${{ github.sha }}"
+
+jobs:
+  test-model:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Setup Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.9'
+        
+    - name: Test YOLO Model
+      run: |
+        pip install ultralytics opencv-python
+        python -c "
+        from ultralytics import YOLO
+        import sys
+        model = YOLO('models/weights/best.pt')
+        results = model('samples/street.jpg', verbose=False)
+        detections = len(results[0].boxes) if results[0].boxes else 0
+        print(f'✅ Found {detections} detections')
+        if detections == 0:
+            sys.exit(1)
+        "
+
+  package-torchserve:
+    runs-on: ubuntu-latest
+    needs: test-model
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Package Model
+      run: |
+        pip install torchserve torch-model-archiver
+        torch-model-archiver \
+          --model-name $MODEL_NAME \
+          --version 1.0 \
+          --serialized-file models/weights/best.pt \
+          --extra-files models/model.py,models/utils.py \
+          --handler models/handler.py \
+          --export-path ./ \
+          --force
+        ls -lh *.mar
+      continue-on-error: true
+
+  export-onnx:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Export ONNX
+      run: |
+        pip install ultralytics onnx onnxslim
+        python -c "
+        from ultralytics import YOLO
+        model = YOLO('models/weights/best.pt')
+        success = model.export(format='onnx', imgsz=640, simplify=True)
+        print('✅ ONNX export successful' if success else '❌ Export failed')
+        "
+      continue-on-error: true

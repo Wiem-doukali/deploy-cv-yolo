@@ -1,0 +1,41 @@
+2026-01-17T21:09:59,986 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Listening on addr:port: 127.0.0.1:9000
+2026-01-17T21:09:59,999 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Successfully loaded C:\Users\dell\miniconda3\Lib\site-packages/ts/configs/metrics.yaml.
+2026-01-17T21:09:59,999 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - [PID]98828
+2026-01-17T21:10:00,000 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Torch worker started.
+2026-01-17T21:10:00,001 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Python runtime: 3.13.9
+2026-01-17T21:10:00,023 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Connection accepted: ('127.0.0.1', 9000).
+2026-01-17T21:10:00,064 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - model_name: yolo, batchSize: 1
+2026-01-17T21:10:00,137 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Failed to initialize model: 'modelFile'
+2026-01-17T21:10:00,140 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Error in handle: 'modelFile'
+2026-01-17T21:10:00,140 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Traceback (most recent call last):
+2026-01-17T21:10:00,141 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG -   File "C:\Users\dell\AppData\Local\Temp\models\47285048d4444714aa1aadcdfcc1dad1\handler.py", line 114, in handle
+2026-01-17T21:10:00,141 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG -     self.initialize(context)
+2026-01-17T21:10:00,142 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG -     ~~~~~~~~~~~~~~~^^^^^^^^^
+2026-01-17T21:10:00,142 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG -   File "C:\Users\dell\AppData\Local\Temp\models\47285048d4444714aa1aadcdfcc1dad1\handler.py", line 29, in initialize
+2026-01-17T21:10:00,143 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG -     model_pt_path = context.manifest['model']['modelFile']
+2026-01-17T21:10:00,143 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG -                     ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+2026-01-17T21:10:00,144 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - KeyError: 'modelFile'
+2026-01-17T21:10:00,144 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - 
+2026-01-17T21:27:31,139 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Listening on addr:port: 127.0.0.1:9000
+2026-01-17T21:27:31,152 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Successfully loaded C:\Users\dell\miniconda3\Lib\site-packages/ts/configs/metrics.yaml.
+2026-01-17T21:27:31,152 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - [PID]124828
+2026-01-17T21:27:31,153 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Torch worker started.
+2026-01-17T21:27:31,153 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Python runtime: 3.13.9
+2026-01-17T21:27:31,174 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Connection accepted: ('127.0.0.1', 9000).
+2026-01-17T21:27:31,222 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - model_name: yolo, batchSize: 1
+2026-01-17T21:27:31,311 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Model directory: C:\Users\dell\AppData\Local\Temp\models\8c682363c30b468e9ff4d7255e6f99f2
+2026-01-17T21:27:31,312 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Model files found: ['best.pt']
+2026-01-17T21:27:31,313 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Loading model from: C:\Users\dell\AppData\Local\Temp\models\8c682363c30b468e9ff4d7255e6f99f2\best.pt
+2026-01-17T21:27:33,725 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Initializing YOLO model from: C:\Users\dell\AppData\Local\Temp\models\8c682363c30b468e9ff4d7255e6f99f2\best.pt
+2026-01-17T21:27:33,725 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Using device: cpu
+2026-01-17T21:27:33,725 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Model initialized successfully
+2026-01-17T21:27:33,726 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Error in preprocessing: 'NoneType' object is not subscriptable
+2026-01-17T21:27:33,726 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Error in handle: 'NoneType' object is not subscriptable
+2026-01-17T21:27:33,727 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - Traceback (most recent call last):
+2026-01-17T21:27:33,727 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG -   File "C:\Users\dell\AppData\Local\Temp\models\8c682363c30b468e9ff4d7255e6f99f2\handler.py", line 141, in handle
+2026-01-17T21:27:33,728 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG -     processed_data = self.preprocess(data)
+2026-01-17T21:27:33,729 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG -   File "C:\Users\dell\AppData\Local\Temp\models\8c682363c30b468e9ff4d7255e6f99f2\handler.py", line 77, in preprocess
+2026-01-17T21:27:33,729 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG -     request = data[0]
+2026-01-17T21:27:33,729 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG -               ~~~~^^^
+2026-01-17T21:27:33,730 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - TypeError: 'NoneType' object is not subscriptable
+2026-01-17T21:27:33,730 [INFO ] W-9000-yolo_1.0-stdout MODEL_LOG - 

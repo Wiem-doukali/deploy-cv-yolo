@@ -1,0 +1,123 @@
+{
+  "image": "street.jpg",
+  "total_detections": 24,
+  "unique_classes": [
+    "person",
+    "traffic light",
+    "truck",
+    "handbag",
+    "backpack"
+  ],
+  "detections": [
+    {
+      "bbox": [
+        119.8,
+        185.97,
+        227.46,
+        268.66
+      ],
+      "confidence": 0.97,
+      "class": 7,
+      "class_name": "truck"
+    },
+    {
+      "bbox": [
+        88.97,
+        244.6,
+        114.83,
+        278.34
+      ],
+      "confidence": 0.954,
+      "class": 24,
+      "class_name": "backpack"
+    },
+    {
+      "bbox": [
+        255.17,
+        201.93,
+        305.89,
+        246.73
+      ],
+      "confidence": 0.911,
+      "class": 7,
+      "class_name": "truck"
+    },
+    {
+      "bbox": [
+        73.87,
+        231.4,
+        103.44,
+        320.0
+      ],
+      "confidence": 0.857,
+      "class": 0,
+      "class_name": "person"
+    },
+    {
+      "bbox": [
+        22.98,
+        198.95,
+        95.17,
+        243.97
+      ],
+      "confidence": 0.826,
+      "class": 7,
+      "class_name": "truck"
+    },
+    {
+      "bbox": [
+        118.63,
+        219.74,
+        132.31,
+        270.97
+      ],
+      "confidence": 0.812,
+      "class": 0,
+      "class_name": "person"
+    },
+    {
+      "bbox": [
+        145.3,
+        225.55,
+        160.58,
+        275.62
+      ],
+      "confidence": 0.802,
+      "class": 0,
+      "class_name": "person"
+    },
+    {
+      "bbox": [
+        94.41,
+        220.05,
+        104.83,
+        247.12
+      ],
+      "confidence": 0.68,
+      "class": 0,
+      "class_name": "person"
+    },
+    {
+      "bbox": [
+        129.47,
+        221.9,
+        140.76,
+        268.62
+      ],
+      "confidence": 0.669,
+      "class": 0,
+      "class_name": "person"
+    },
+    {
+      "bbox": [
+        42.51,
+        134.05,
+        53.49,
+        149.51
+      ],
+      "confidence": 0.658,
+      "class": 9,
+      "class_name": "traffic light"
+    }
+  ]
+}

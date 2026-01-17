@@ -1,0 +1,6 @@
+2026-01-17T21:10:00,150 - WorkerLoadTime.Milliseconds:3403.0|#WorkerName:W-9000-yolo_1.0,Level:Host|#hostname:DESKTOP-6K7A1RN,timestamp:1768680600
+2026-01-17T21:10:00,151 - WorkerThreadTime.Milliseconds:7.0|#Level:Host|#hostname:DESKTOP-6K7A1RN,timestamp:1768680600
+2026-01-17T21:27:33,736 - WorkerLoadTime.Milliseconds:5218.0|#WorkerName:W-9000-yolo_1.0,Level:Host|#hostname:DESKTOP-6K7A1RN,timestamp:1768681653
+2026-01-17T21:27:33,737 - WorkerThreadTime.Milliseconds:8.0|#Level:Host|#hostname:DESKTOP-6K7A1RN,timestamp:1768681653
+2026-01-17T21:35:59,773 - Requests4XX.Count:1.0|#Level:Host|#hostname:DESKTOP-6K7A1RN,timestamp:1768682159
+2026-01-17T21:36:13,851 - Requests4XX.Count:1.0|#Level:Host|#hostname:DESKTOP-6K7A1RN,timestamp:1768682173
